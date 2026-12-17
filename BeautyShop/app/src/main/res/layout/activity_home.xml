@@ -1,4 +1,3 @@
-
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
@@ -8,71 +7,48 @@
     android:background="#FFF5F8"
     android:padding="16dp">
 
-    <!-- Tiêu đề -->
     <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="BEAUTYSHOP"
         android:textColor="#D94F83"
-        android:textSize="26sp"
+        android:textSize="28sp"
         android:textStyle="bold"
         android:gravity="center"
-        android:layout_marginTop="12dp" />
-
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Khám phá vẻ đẹp của bạn"
-        android:textColor="#777777"
-        android:textSize="14sp"
-        android:gravity="center"
-        android:layout_marginTop="5dp"
         android:layout_marginBottom="20dp" />
 
-    <!-- Ô tìm kiếm -->
     <EditText
         android:id="@+id/edtSearch"
         android:layout_width="match_parent"
-        android:layout_height="50dp"
-        android:background="#FFFFFF"
+        android:layout_height="wrap_content"
         android:hint="Tìm kiếm mỹ phẩm..."
         android:padding="12dp"
-        android:textSize="14sp"
-        android:singleLine="true"
-        android:inputType="text" />
+        android:layout_marginBottom="16dp" />
 
-    <!-- Tiêu đề danh sách -->
     <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Sản phẩm nổi bật"
+        android:text="SẢN PHẨM NỔI BẬT"
         android:textColor="#333333"
-        android:textSize="19sp"
+        android:textSize="18sp"
         android:textStyle="bold"
-        android:layout_marginTop="22dp"
         android:layout_marginBottom="12dp" />
 
-    <!-- Danh sách sản phẩm -->
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/recyclerViewProducts"
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
-        android:clipToPadding="false"
-        android:paddingBottom="8dp"
         app:layoutManager="androidx.recyclerview.widget.GridLayoutManager"
         app:spanCount="2" />
 
-    <!-- Nút xem giỏ hàng -->
     <Button
         android:id="@+id/btnGoCart"
         android:layout_width="match_parent"
-        android:layout_height="52dp"
+        android:layout_height="wrap_content"
         android:text="XEM GIỎ HÀNG"
         android:textColor="#FFFFFF"
-        android:textSize="15sp"
-        android:textStyle="bold"
         android:backgroundTint="#D94F83"
-        android:layout_marginTop="10dp" />
+        android:layout_marginTop="12dp" />
 
 </LinearLayout>
