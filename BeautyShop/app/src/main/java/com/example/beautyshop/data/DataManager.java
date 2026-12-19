@@ -1,6 +1,7 @@
 
 package com.example.beautyshop.data;
 
+import com.example.beautyshop.R;
 import com.example.beautyshop.model.User;
 import com.example.beautyshop.model.Product;
 import com.example.beautyshop.model.CartItem;
@@ -21,33 +22,41 @@ public class DataManager {
     // Khởi tạo dữ liệu ban đầu
     static {
         userList.add(new User("Quản trị viên", "admin", "123456"));
+
+        // Sản phẩm 1: Sữa rửa mặt
         productList.add(new Product(
                 1,
                 "Sữa rửa mặt",
                 "Sữa rửa mặt dịu nhẹ, giúp làm sạch da.",
                 120000,
-                android.R.drawable.ic_menu_gallery
+                R.drawable.sua_rua_mat
         ));
+
+        // Sản phẩm 2: Kem dưỡng da
         productList.add(new Product(
                 2,
                 "Kem dưỡng da",
                 "Kem dưỡng ẩm giúp da mềm mại.",
                 180000,
-                android.R.drawable.ic_menu_gallery
+                R.drawable.kem_duong_da
         ));
+
+        // Sản phẩm 3: Son môi
         productList.add(new Product(
                 3,
                 "Son môi",
                 "Son môi màu đẹp, lâu trôi.",
                 150000,
-                android.R.drawable.ic_menu_gallery
+                R.drawable.son_moi
         ));
+
+        // Sản phẩm 4: Nước tẩy trang
         productList.add(new Product(
                 4,
                 "Nước tẩy trang",
                 "Nước tẩy trang giúp làm sạch lớp trang điểm.",
                 135000,
-                android.R.drawable.ic_menu_gallery
+                R.drawable.nuoc_tay_trang
         ));
     }
 }
